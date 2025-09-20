@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notes Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="/static/script.js"></script>
+  </head>
+
+  <body class="bg-gray-100 min-h-screen flex flex-col items-center p-4">
+
+    <h1 class="text-3xl font-bold mb-4">Notes Dashboard</h1>
+
+    <!-- Notes Grid -->
+    <div id="notes-grid"
+      class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 mb-6 w-full max-w-6xl">
+      <!-- Cards will be injected here -->
+    </div>
+
+    <!-- Input Box -->
+    <div class="w-full max-w-2xl flex">
+      <input id="agent-input" type="text" placeholder="Type your message..."
+        class="flex-1 p-2 border rounded-l-md focus:outline-none" />
+      <button id="send-btn" class="bg-blue-500 text-white p-2 rounded-r-md hover:bg-blue-600">
+        Send
+      </button>
+    </div>
+  </body>
+
+</html>
